@@ -8,7 +8,7 @@
  * @package Ansyori_Product360
  * @license MIT
  *
- * @author Ansyori <ansyori@kemana.com>
+ * @author Ansyori <ansyori@gmail.com>
  */
 
 declare(strict_types=1);
