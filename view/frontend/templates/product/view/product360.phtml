@@ -1,0 +1,40 @@
+<?php
+/**
+ * Copyright (c) 2026 Ansyori
+ */
+
+declare(strict_types=1);
+
+/** @var \Ansyori\Product360\Block\Product\View\Product360 $block */
+$frames = $block->getFrames();
+if (!$frames) {
+    return;
+}
+
+$firstFrame = $frames[0];
+?>
+
+<div class="product360-viewer" data-role="product360-viewer">
+    <div class="product360-viewer__header">
+        <strong class="product360-viewer__title"><?= $block->escapeHtml(__('360 View')) ?></strong>
+        <span class="product360-viewer__hint"><?= $block->escapeHtml(__('Scroll or drag to rotate')) ?></span>
+    </div>
+    <div class="product360-viewer__stage"
+         data-mage-init='{"Ansyori_Product360/js/product-360":{"frames":<?= /* @noEscape */ $block->getFramesJson() ?>}}'>
+        <button type="button" class="product360-viewer__nav product360-viewer__nav--prev" data-role="prev">
+            <?= $block->escapeHtml(__('Prev')) ?>
+        </button>
+        <img class="product360-viewer__image"
+             data-role="frame"
+             src="<?= $block->escapeUrl($firstFrame['url']) ?>"
+             alt="<?= $block->escapeHtmlAttr($firstFrame['label'] ?: __('Product 360 frame 1')) ?>"
+             loading="lazy"/>
+        <button type="button" class="product360-viewer__nav product360-viewer__nav--next" data-role="next">
+            <?= $block->escapeHtml(__('Next')) ?>
+        </button>
+    </div>
+    <div class="product360-viewer__footer">
+        <span class="product360-viewer__counter" data-role="counter">1 / <?= count($frames) ?></span>
+        <span class="product360-viewer__label" data-role="label"><?= $block->escapeHtml($firstFrame['label']) ?></span>
+    </div>
+</div>

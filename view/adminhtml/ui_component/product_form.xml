@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd">
+    <fieldset name="product_360_view" sortOrder="81">
+        <settings>
+            <label translate="true">Product Images 360 view</label>
+            <collapsible>true</collapsible>
+            <opened>false</opened>
+        </settings>
+        <htmlContent name="product360_gallery">
+            <block class="Ansyori\Product360\Block\Adminhtml\Product\Helper\Form\Product360"
+                   name="product360_gallery">
+                <block class="Ansyori\Product360\Block\Adminhtml\Product\Helper\Form\Product360\Content"
+                       as="content"/>
+            </block>
+        </htmlContent>
+    </fieldset>
+</form>

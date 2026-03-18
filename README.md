@@ -1,6 +1,8 @@
-# Ansyori Product360 for Magento 2
+# Magento Product 360 View for Magento 2
 
 `Ansyori_Product360` adds a simple 360-degree product image viewer to the Magento 2 product detail page and provides an admin interface to manage the frame sequence from the product edit form.
+
+Repository: `https://github.com/anzmage/magento-product-360-view`
 
 ## Features
 
@@ -74,5 +76,5 @@ Customers can interact with it by:
 ## Package Information
 
 - Module name: `Ansyori_Product360`
-- Composer package: `ansyori/module-product360`
+- Composer package: `anzmage/module-product-360-view`
 - License: MIT
